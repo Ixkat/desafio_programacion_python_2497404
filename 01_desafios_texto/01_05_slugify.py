@@ -9,6 +9,7 @@ def slugify(texto):
         .replace(" ", "-")
     )
 
+    #[^abc]: coincide con cualquier caracter distinto a a, b y c
     slug = re.sub("[^\w\-]", "", slug)
     return slug
 
